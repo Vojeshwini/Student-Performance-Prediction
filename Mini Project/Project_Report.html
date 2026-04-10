@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Mini Project Final Report</title>
+    <style>
+        body {
+            font-family: "Times New Roman", Times, serif;
+            font-size: 12pt;
+            line-height: 1.5;
+            text-align: justify;
+            margin: 1in;
+            color: #000;
+        }
+        h1, h2, h3 {
+            font-family: "Times New Roman", Times, serif;
+            font-weight: bold;
+            font-size: 12pt; 
+            text-align: left;
+            margin-top: 1.5em;
+            margin-bottom: 0.5em;
+        }
+        .center-heading {
+            text-align: center;
+        }
+        p {
+            margin-bottom: 1em;
+        }
+        img {
+            max-width: 100%;
+            height: auto;
+            border: 1px solid #ccc;
+            margin-top: 1em;
+            margin-bottom: 1em;
+        }
+        ol, ul {
+            margin-bottom: 1em;
+        }
+    </style>
+</head>
+<body>
+
+    <h1 class="center-heading">MINI PROJECT REPORT</h1>
+    <h1 class="center-heading">Student Success AI Predictor Using Fuzzy Cognitive Maps</h1>
+    <br/>
+
+    <h2>1. Problem Statement</h2>
+    <p>Predicting academic performance typically relies on isolated factors such as attendance or historical grades. However, human cognitive behavior is heavily interconnected. The objective of this project is to develop an interactive, web-based Artificial Intelligence dashboard that uses Fuzzy Cognitive Maps (FCM) and Nonlinear Hebbian Learning (NHL) to simulate and forecast student academic performance. This project aims to demonstrate how continuous daily lifestyle variables—such as stress, sleep quality, peer influence, and motivation—causally interact and culminate in longitudinal academic outcomes visually, making the AI's internal logic easily understandable to human operators.</p>
+
+    <h2>2. Dataset Description</h2>
+    <p>Unlike traditional machine learning models requiring sweeping historical static CSV datasets, this project utilizes an Expert-Driven Causal Matrix based on the mathematical principles of Fuzzy Logic. The baseline "dataset" acts as a dynamic, 8x8 mathematical correlation grid denoting the positive and negative weights connecting cognitive nodes (for instance, the rule that Mental Stress heavily and inversely impacts Sleep Quality over time). Real-time user input via UI sliders serves as the live activation dataset continuously streamed into the inference engine.</p>
+
+    <h2>3. Methodology</h2>
+    <p>The system's core methodology is rooted in <b>Fuzzy Cognitive Maps (FCM)</b>. The calculation steps are mapped as follows:</p>
+    <ol>
+        <li><b>Inference Generation:</b> The calculation executes Kosko's sensitive threshold formula to compute the vector state of the network. A centered continuous sigmoid squashing function bounds all node values between 0.0 and 1.0 (representing 0% to 100%), ensuring mathematical stability.</li>
+        <li><b>Nonlinear Hebbian Learning (NHL):</b> Upon passing mid-semester or monthly temporal stages, an unsupervised NHL algorithm loops through the node relationships. The algorithm systematically analyzes the differentials in node activations to adjust the connection weights, allowing the AI to naturally adapt and biological tune localized weights based on historical observations.</li>
+    </ol>
+
+    <h2>4. Software and Tools Used</h2>
+    <ul>
+        <li><b>Frontend Framework:</b> React via Vite</li>
+        <li><b>Programming Languages:</b> JavaScript (ES6+), HTML5, Vanilla CSS3</li>
+        <li><b>Data Visualization:</b> Recharts library (Composited Bar & Line plotting)</li>
+        <li><b>Icons & UI Assets:</b> Lucide-React</li>
+        <li><b>Logic Engine:</b> Custom JavaScript algorithmic FCM matrices.</li>
+    </ul>
+
+    <h2>5. GitHub Repository Link</h2>
+    <p>The entire source code, deployment instructions, and documentation can be located at the following public repository:</p>
+    <p><b>[INSERT YOUR GITHUB REPO LINK HERE - e.g., https://github.com/Username/Student-Success-AI]</b></p>
+
+    <h2>6. GitHub Repository Overview (Screenshots)</h2>
+    <p><b>[INSERT GITHUB REPOSITORY SCREENSHOT HERE]</b></p>
+    <p><i>(Directions: Please take a brief screenshot of your formatted web folder inside GitHub once you push the code and swap it with this text.)</i></p>
+
+    <h2>7. Implementation / Source Code</h2>
+    <p>The project structurally cleanly delineates its user interface from the heavy mathematical backend. The <code>fcm.js</code> script serves as the centralized AI handler processing the logic matrices:</p>
+    <p><code>
+        // Kosko's threshold formula <br/>
+        nextActivations[j] = sigmoid(lambda * (sum - 0.5)); <br/>
+        <br/>
+        // Nonlinear Hebbian Learning Execution <br/>
+        const delta = learningRate * activations[i] * (activations[j] - sign * activations[i] * weights[i][j]); <br/>
+    </code></p>
+    <p>The <code>App.jsx</code> and <code>Dashboard.jsx</code> scripts connect this algorithm dynamically via functional React hooks, automatically pushing the live predicted arrays immediately out to the frontend Recharts module without desyncing the operator's current UI configurations.</p>
+
+    <h2>8. Results and Output (Screenshots & Analysis)</h2>
+    <p>The model successfully processes real-time parameter configuration, accurately lowering final predicted scores dynamically when negative attributes (like extreme Stress or poor Peer Influence) are elevated by operators on the dashboard. Upon utilizing the built in programmed AI simulation scenario testing module ("Stress to Success" Story logic block), the model cleanly visually demonstrates a mid-term failure, followed seamlessly by a massive AI-adjusted prediction spike upon intervening with positive traits like sleep.</p>
+    <p><b>Application Output:</b></p>
+    <img src="assets/screenshot.png" alt="Dashboard AI Prediction Module Visual Output" />
+
+</body>
+</html>
